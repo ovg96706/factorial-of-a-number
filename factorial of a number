@@ -1,0 +1,7 @@
+a = int(input()) 
+b=1
+k=1
+while k <= a:
+    b *= k
+    k+=1
+print(b) 
